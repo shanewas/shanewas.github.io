@@ -212,7 +212,7 @@ section > h2 { font-size: var(--step-2); margin-bottom: 1.25rem; }
   overflow: hidden; margin-top: 1rem;
 }
 .pkg > img {
-  display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover;
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover;
   border-bottom: 1px solid var(--rule);
 }
 .pkg__body { padding: 1.25rem 1.5rem 1.4rem; }
