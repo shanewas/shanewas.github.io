@@ -203,6 +203,33 @@ section > h2 { font-size: var(--step-2); margin-bottom: 1.25rem; }
 .more__what { color: var(--muted); }
 @media (min-width: 700px) { .more li { grid-template-columns: 13rem 1fr auto; align-items: baseline; } }
 
+/* ---------- packages showcase ---------- */
+
+.subhead { font-size: var(--step-1); margin: 2.25rem 0 0.5rem; }
+#packages { scroll-margin-top: 4.5rem; }
+.pkg {
+  background: var(--surface); border: 1px solid var(--rule); border-radius: 10px;
+  overflow: hidden; margin-top: 1rem;
+}
+.pkg > img {
+  display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover;
+  border-bottom: 1px solid var(--rule);
+}
+.pkg__body { padding: 1.25rem 1.5rem 1.4rem; }
+.pkg h3 { font-size: var(--step-1); margin-bottom: 0.4rem; }
+.pkg__meta { font-size: 0.95rem; color: var(--muted); margin-bottom: 0.75rem; }
+.pkg p { color: var(--muted); }
+.pkg__install {
+  font-family: var(--mono); font-size: 0.88rem; color: var(--ink);
+  background: var(--paper); border: 1px solid var(--rule); border-radius: 6px;
+  padding: 0.55rem 0.75rem; overflow-x: auto; white-space: nowrap;
+}
+.pkg__note { font-size: 0.95rem; margin-bottom: 0; }
+.pkg-grid { display: grid; gap: 1rem; margin-top: 1rem; }
+.pkg-grid .pkg { margin-top: 0; }
+@media (min-width: 700px) { .pkg-grid { grid-template-columns: 1fr 1fr; } }
+.featured--after { margin-top: 1rem; }
+
 /* ---------- research, roles, contact ---------- */
 
 .record li { padding: 1rem 0; border-top: 1px solid var(--rule); }

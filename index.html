@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Shanewas Ahmed, backend systems engineer in Japan</title>
-  <meta name="description" content="Backend systems engineer in Japan building PDF and digital-signature infrastructure in C++ and C#. Japan patent JP 2025-169170 A, IEEE author, open-source packages on PyPI, npm and NuGet.">
+  <meta name="description" content="Backend systems engineer in Japan building PDF and digital-signature infrastructure in C++ and C#. IEEE author, open-source packages on PyPI, npm and NuGet.">
   <link rel="canonical" href="https://shanewas.com/">
   <link rel="alternate" hreflang="en" href="https://shanewas.com/">
   <link rel="alternate" hreflang="ja" href="https://shanewas.com/index_ja.html">
@@ -19,7 +19,7 @@
   <meta property="og:site_name" content="Shanewas Ahmed">
   <meta property="og:url" content="https://shanewas.com/">
   <meta property="og:title" content="Shanewas Ahmed, backend systems engineer in Japan">
-  <meta property="og:description" content="PDF and digital-signature infrastructure in C++ and C#. Japan patent holder, IEEE author, open-source packages on PyPI, npm and NuGet.">
+  <meta property="og:description" content="PDF and digital-signature infrastructure in C++ and C#. IEEE author, open-source packages on PyPI, npm and NuGet.">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ja_JP">
   <meta property="og:image" content="https://shanewas.com/assets/img/og-cover.png">
@@ -65,6 +65,7 @@
       <nav class="rail__index" aria-label="Sections">
         <a href="#work">Work</a>
         <a href="#projects">Projects</a>
+        <a href="#packages">Packages</a>
         <a href="#research">Research</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -87,12 +88,11 @@
           <text x="30" y="45" font-size="27" text-anchor="middle">ワ</text>
           <text x="30" y="77" font-size="27" text-anchor="middle">ジ</text>
         </svg>
-        <p class="hero__role">Backend systems engineer in Japan. I build PDF and digital-signature infrastructure, software that has to be right down to the byte.</p>
+        <p class="hero__role">I am Shanewas Ahmed Nabil, a software engineer in Miyazaki, Japan. I spend my days on document and signing systems, and my evenings building the developer tools I wish existed. The biggest of them is agent-browser-bridge, which lets coding agents work inside a real browser session. I have also contributed to Microsoft's Roslyn compiler.</p>
 
         <ul class="proof">
-          <li><strong>Japan patent JP 2025-169170 A</strong> for electronic signatures with the My Number Card</li>
           <li><strong>AIW Core</strong>, an automation platform I architected, ran in production at five major banks</li>
-          <li><strong>Five open-source packages</strong> on PyPI, npm and NuGet</li>
+          <li><strong>Eight open-source packages</strong> on PyPI, npm and NuGet</li>
         </ul>
 
         <div class="hero__actions">
@@ -110,7 +110,7 @@
             <div>
               <h3>SkyCom Corporation</h3>
               <div class="timeline__role">Software engineer, Japan</div>
-              <p>Core developer on SkyPDF, SkyCom’s PDF engine: parsing, rendering and signature validation in C++ and C# on RHEL. I designed its WebAPI for signing, rendering and conversion, built the RPM packaging and CI/CD pipeline, and removed an API bottleneck that doubled production throughput. The My Number Card signing work became patent JP 2025-169170 A.</p>
+              <p>Core developer on SkyPDF, SkyCom’s PDF engine: parsing, rendering and signature validation in C++ and C# on RHEL. I designed its WebAPI for signing, rendering and conversion, built the RPM packaging and CI/CD pipeline, and removed an API bottleneck that doubled production throughput. I am named as an inventor on a Japanese patent that came out of this work.</p>
             </div>
           </li>
           <li>
@@ -142,25 +142,106 @@
         <h2 id="projects-h">Projects</h2>
         <p class="lede">SkyPDF is proprietary, so everything below is work you can inspect yourself.</p>
 
-        <div class="featured">
-          <article class="project">
-            <h3>Agentic Stealth Browser</h3>
-            <div class="project__meta">Python and Playwright, v3.0.0 on PyPI, MIT</div>
-            <p>Browser automation for AI agents that holds up against bot detection: consistent fingerprints across TLS, navigator, WebGL and Canvas, human-like input, block detection with recovery, and an MCP server so agents can drive it directly.</p>
+        <h3 class="subhead" id="packages">Published packages</h3>
+        <p class="lede">Eight packages published under my own name on PyPI, NuGet and npm. The first one is where most of my time goes.</p>
+
+        <article class="pkg pkg--flagship">
+          <img src="assets/img/pkg-agent-browser-bridge.webp" alt="Illustration of a robot arm operating a web browser whose elements carry reference markers" width="2048" height="1152">
+          <div class="pkg__body">
+            <h3>agent-browser-bridge</h3>
+            <div class="pkg__meta">Python, v4.5.0 on PyPI, MIT</div>
+            <p>Agent Browser Bridge lets AI agents drive the browser tabs you already have open, by element reference, over MCP, a CLI or Python, so your logins and sessions keep working.</p>
+            <p class="pkg__install"><code>pip install agent-browser-bridge</code></p>
             <div class="links">
-              <a href="https://github.com/shanewas/agentic-stealth-browser" rel="noopener">Source on GitHub</a>
-              <a href="https://pypi.org/project/agentic-stealth-browser/" rel="noopener">PyPI package</a>
+              <a href="https://pypi.org/project/agent-browser-bridge/" rel="noopener">PyPI package</a>
+              <a href="https://github.com/shanewas/agent-browser-bridge" rel="noopener">Source on GitHub</a>
+              <a href="agent-browser-bridge/">Project page</a>
+            </div>
+            <p class="pkg__note">It began life as edge-agent-bridge, which stays on PyPI as a compatibility shim for the old name.</p>
+          </div>
+        </article>
+
+        <div class="pkg-grid">
+          <article class="pkg">
+            <img src="assets/img/pkg-agentic-stealth-browser.webp" alt="Illustration of a camouflaged browser window with a fingerprint dissolving into waves" width="2048" height="1152" loading="lazy">
+            <div class="pkg__body">
+              <h3>agentic-stealth-browser</h3>
+              <div class="pkg__meta">Python and Playwright, v3.0.0 on PyPI, MIT</div>
+              <p>Agentic Stealth Browser is a production-grade, human-mimicking browser automation framework for autonomous agents, and it survives modern anti-bot systems.</p>
+              <p class="pkg__install"><code>pip install agentic-stealth-browser</code></p>
+              <div class="links">
+                <a href="https://pypi.org/project/agentic-stealth-browser/" rel="noopener">PyPI package</a>
+                <a href="https://github.com/shanewas/agentic-stealth-browser" rel="noopener">Source on GitHub</a>
+              </div>
             </div>
           </article>
-          <article class="project">
-            <h3>Edge Agent Bridge</h3>
-            <div class="project__meta">Python and a browser extension, v2.5.0 on PyPI, MIT</div>
-            <p>Lets a script or an AI agent drive the Edge tab you already have open, so logins and VPN sessions survive. Commands travel over a local WebSocket with a 9 ms median round trip, and batching 50 actions runs 7.9 times faster than sending them one by one. No telemetry and no dependencies beyond Python 3.10.</p>
-            <div class="links">
-              <a href="https://github.com/shanewas/edge-agent-bridge" rel="noopener">Source on GitHub</a>
-              <a href="https://pypi.org/project/edge-agent-bridge/" rel="noopener">PyPI package</a>
+          <article class="pkg">
+            <img src="assets/img/pkg-mragent-oss.webp" alt="Illustration of a network of memory nodes shaped like a brain, with an agent plugging in a module" width="2048" height="1152" loading="lazy">
+            <div class="pkg__body">
+              <h3>mragent-oss</h3>
+              <div class="pkg__meta">Python, v0.1.0 on PyPI</div>
+              <p>MRAgent is a pluggable open-source memory layer that gives AI agents persistent, structured memory across sessions.</p>
+              <p class="pkg__install"><code>pip install mragent-oss</code></p>
+              <div class="links">
+                <a href="https://pypi.org/project/mragent-oss/" rel="noopener">PyPI package</a>
+              </div>
             </div>
           </article>
+          <article class="pkg">
+            <img src="assets/img/pkg-engram-sync.webp" alt="Illustration of two laptops exchanging memory blocks along a branching path" width="2048" height="1152" loading="lazy">
+            <div class="pkg__body">
+              <h3>engram-sync</h3>
+              <div class="pkg__meta">Python, v3.2.1 on PyPI</div>
+              <p>Engram Sync gives AI coding agents a memory that follows them across machines, synced through your own private git repo.</p>
+              <p class="pkg__install"><code>pip install engram-sync</code></p>
+              <div class="links">
+                <a href="https://pypi.org/project/engram-sync/" rel="noopener">PyPI package</a>
+                <a href="https://github.com/shanewas/engram" rel="noopener">Source on GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="pkg">
+            <img src="assets/img/pkg-posixipc.webp" alt="Illustration of two processes sharing one glowing memory block with a semaphore light" width="2048" height="1152" loading="lazy">
+            <div class="pkg__body">
+              <h3>Shanewas.PosixIpc</h3>
+              <div class="pkg__meta">.NET, v1.0.1 on NuGet, MIT</div>
+              <p>Shanewas.PosixIpc gives .NET applications System V shared memory and semaphores on Linux, through P/Invoke with no native payload.</p>
+              <p class="pkg__install"><code>dotnet add package Shanewas.PosixIpc</code></p>
+              <div class="links">
+                <a href="https://www.nuget.org/packages/Shanewas.PosixIpc/" rel="noopener">NuGet package</a>
+                <a href="https://github.com/shanewas/posix-ipc-dotnet" rel="noopener">Source on GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="pkg">
+            <img src="assets/img/pkg-form-validation.webp" alt="Illustration of a form whose rows carry check marks, with one row flagged" width="2048" height="1152" loading="lazy">
+            <div class="pkg__body">
+              <h3>@shanewas/form-validation</h3>
+              <div class="pkg__meta">TypeScript, v1.3.3 on npm</div>
+              <p>@shanewas/form-validation is a rule-driven validation engine that behaves the same in Node and in the browser, including cross-field rules and custom validators.</p>
+              <p class="pkg__install"><code>npm install @shanewas/form-validation</code></p>
+              <div class="links">
+                <a href="https://www.npmjs.com/package/@shanewas/form-validation" rel="noopener">npm package</a>
+                <a href="https://github.com/shanewas/ValidationEngine" rel="noopener">Source on GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="pkg">
+            <img src="assets/img/pkg-doppelhand.webp" alt="Illustration of a desktop with a large cursor guided by a translucent hand" width="2048" height="1152" loading="lazy">
+            <div class="pkg__body">
+              <h3>doppelhand</h3>
+              <div class="pkg__meta">Python, v1.5.0 on PyPI, MIT</div>
+              <p>Doppelhand gave AI agents screenshots, mouse and keyboard control on Windows through a warm local server, and it has since merged into agent-browser-bridge.</p>
+              <p class="pkg__install"><code>pip install doppelhand</code></p>
+              <div class="links">
+                <a href="https://pypi.org/project/doppelhand/" rel="noopener">PyPI package</a>
+                <a href="https://github.com/shanewas/doppelhand" rel="noopener">Source on GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="featured featured--after">
           <article class="project">
             <h3>GhostScrape</h3>
             <div class="project__meta">FastAPI and PostgreSQL, live SaaS</div>
@@ -172,28 +253,8 @@
         </div>
 
         <div class="more">
-          <h3>Smaller libraries and tools</h3>
+          <h3>More projects</h3>
           <ul>
-            <li>
-              <span class="more__name">Doppelhand</span>
-              <span class="more__what">Screenshots, mouse and keyboard on Windows for any AI agent, with 6 ms actions through a warm local server. v1.4.0 on PyPI.</span>
-              <span class="links"><a href="https://github.com/shanewas/doppelhand" rel="noopener">GitHub</a><a href="https://pypi.org/project/doppelhand/" rel="noopener">PyPI</a></span>
-            </li>
-            <li>
-              <span class="more__name">Shanewas.PosixIpc</span>
-              <span class="more__what">System V shared memory and semaphores for .NET on Linux, through P/Invoke with no native payload. v1.0.1 on NuGet.</span>
-              <span class="links"><a href="https://github.com/shanewas/posix-ipc-dotnet" rel="noopener">GitHub</a><a href="https://www.nuget.org/packages/Shanewas.PosixIpc/" rel="noopener">NuGet</a></span>
-            </li>
-            <li>
-              <span class="more__name">Engram</span>
-              <span class="more__what">Memory for coding agents that syncs between machines, kept as reviewable commits in a private git repo.</span>
-              <span class="links"><a href="https://github.com/shanewas/engram" rel="noopener">GitHub</a></span>
-            </li>
-            <li>
-              <span class="more__name">@shanewas/form-validation</span>
-              <span class="more__what">Rule-driven form validation that behaves the same in Node and in the browser. v1.3.3 on npm.</span>
-              <span class="links"><a href="https://github.com/shanewas/ValidationEngine" rel="noopener">GitHub</a><a href="https://www.npmjs.com/package/@shanewas/form-validation" rel="noopener">npm</a></span>
-            </li>
             <li>
               <span class="more__name">ATS Resume Analyzer</span>
               <span class="more__what">Scores a resume the way an applicant tracking system would and suggests targeted rewrites.</span>
@@ -206,10 +267,6 @@
       <section id="research" aria-labelledby="research-h">
         <h2 id="research-h">Research and education</h2>
         <ul class="record">
-          <li>
-            <h3>Japan patent JP 2025-169170 A</h3>
-            <p>Electronic signature system using the My Number Card. Filed in 2025 with SkyCom Corporation. <a href="https://www.j-platpat.inpit.go.jp/" rel="noopener">Search it on J-PlatPat</a></p>
-          </li>
           <li>
             <h3>Alzheimer’s prediction using deep learning</h3>
             <p>IEEE, 2019. <a href="https://ieeexplore.ieee.org/document/9306649" rel="noopener">Read it on IEEE Xplore</a></p>
