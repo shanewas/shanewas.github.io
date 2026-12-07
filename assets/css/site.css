@@ -15,6 +15,7 @@
 }
 
 :root {
+  color-scheme: light dark;
   --paper: #f5f6f8;
   --surface: #ffffff;
   --ink: #16202c;
