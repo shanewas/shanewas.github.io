@@ -65,6 +65,7 @@
       <nav class="rail__index" aria-label="セクション">
         <a href="#work">経歴</a>
         <a href="#projects">プロジェクト</a>
+        <a href="#packages">パッケージ</a>
         <a href="#research">研究・学歴</a>
         <a href="#contact">お問い合わせ</a>
       </nav>
@@ -87,7 +88,7 @@
           <text x="30" y="45" font-size="27" text-anchor="middle">ワ</text>
           <text x="30" y="77" font-size="27" text-anchor="middle">ジ</text>
         </svg>
-        <p class="hero__role">日本で働くバックエンドシステムエンジニア。1バイトの誤りも許されない、PDFと電子署名の基盤を開発しています。</p>
+        <p class="hero__role">私は Shanewas Ahmed Nabil です。日本の宮崎で働くソフトウェアエンジニアです。日中は文書と署名のシステムに携わり、夜は自分が欲しいと思う開発者向けツールを作っています。その中で最も大きなものが agent-browser-bridge で、コーディングエージェントが実際のブラウザセッションの中で作業できるようにするツールです。Microsoft の Roslyn コンパイラへの貢献も行っています。</p>
 
         <ul class="proof">
           <li>設計した自動化基盤 <strong>AIW Core</strong> が、大手銀行5行の本番環境で稼働</li>
@@ -109,7 +110,7 @@
             <div>
               <h3>株式会社スカイコム</h3>
               <div class="timeline__role">ソフトウェアエンジニア（日本）</div>
-              <p>スカイコムのPDFエンジン SkyPDF のコア開発を担当。C++ / C# を用いたRHEL上での解析・レンダリング・署名検証の実装、署名・レンダリング・変換のためのWebAPI設計、RPMパッケージングとCI/CDパイプラインの構築を担当。APIのボトルネックを解消し、本番環境のスループットを2倍に改善。</p>
+              <p>スカイコムのPDFエンジン SkyPDF のコア開発を担当。C++ / C# を用いたRHEL上での解析・レンダリング・署名検証の実装、署名・レンダリング・変換のためのWebAPI設計、RPMパッケージングとCI/CDパイプラインの構築を担当。APIのボトルネックを解消し、本番環境のスループットを2倍に改善。この業務に関連して、日本の特許の発明者の一人として名前が記載されています。</p>
             </div>
           </li>
           <li>
@@ -141,29 +142,110 @@
         <h2 id="projects-h">プロジェクト</h2>
         <p class="lede">SkyPDFは非公開のため、以下はすべてご自身で確認できる成果物です。</p>
 
-        <div class="featured">
-          <article class="project">
-            <h3>Agentic Stealth Browser</h3>
-            <div class="project__meta">Python / Playwright、PyPIでv3.0.0を公開、MITライセンス</div>
-            <p>ボット検知に耐えるAIエージェント向けのブラウザ自動化ライブラリ。TLS・navigator・WebGL・Canvasにわたる一貫したフィンガープリント、人間らしい操作、ブロック検知と復旧、エージェントから直接操作できるMCPサーバーを備える。</p>
+        <h3 class="subhead" id="packages">公開パッケージ</h3>
+        <p class="lede">PyPI、NuGet、npm で自分の名前で公開している8つのパッケージです。最初の1つに最も多くの時間を費やしています。</p>
+
+        <article class="pkg pkg--flagship">
+          <img src="assets/img/pkg-agent-browser-bridge.webp" alt="要素に参照マーカーが付いたWebブラウザを操作するロボットアームのイラスト" width="2048" height="1152">
+          <div class="pkg__body">
+            <h3>agent-browser-bridge</h3>
+            <div class="pkg__meta">Python、PyPIでv4.5.0を公開、MITライセンス</div>
+            <p>Agent Browser Bridge は、AIエージェントがすでに開いているブラウザのタブを、要素への参照を使って MCP、CLI、Python から操作できるようにするツールです。ログイン状態やセッションはそのまま維持されます。</p>
+            <p class="pkg__install"><code>pip install agent-browser-bridge</code></p>
             <div class="links">
-              <a href="https://github.com/shanewas/agentic-stealth-browser" rel="noopener">GitHubのソース</a>
-              <a href="https://pypi.org/project/agentic-stealth-browser/" rel="noopener">PyPIパッケージ</a>
+              <a href="https://pypi.org/project/agent-browser-bridge/" rel="noopener">PyPIパッケージ</a>
+              <a href="https://github.com/shanewas/agent-browser-bridge" rel="noopener">GitHubのソース</a>
+              <a href="agent-browser-bridge/">プロジェクトページ</a>
+            </div>
+            <p class="pkg__note">もともとは edge-agent-bridge という名前で始まり、旧名称向けの互換シムとして PyPI に残しています。</p>
+          </div>
+        </article>
+
+        <div class="pkg-grid">
+          <article class="pkg">
+            <img src="assets/img/pkg-agentic-stealth-browser.webp" alt="フィンガープリントが波に溶けていく、カモフラージュされたブラウザウィンドウのイラスト" width="2048" height="1152" loading="lazy">
+            <div class="pkg__body">
+              <h3>agentic-stealth-browser</h3>
+              <div class="pkg__meta">Python / Playwright、PyPIでv3.0.0を公開、MITライセンス</div>
+              <p>Agentic Stealth Browser は、自律エージェント向けの本番利用可能なブラウザ自動化フレームワークです。人間の操作を模倣し、現代のボット対策システムにも耐えます。</p>
+              <p class="pkg__install"><code>pip install agentic-stealth-browser</code></p>
+              <div class="links">
+                <a href="https://pypi.org/project/agentic-stealth-browser/" rel="noopener">PyPIパッケージ</a>
+                <a href="https://github.com/shanewas/agentic-stealth-browser" rel="noopener">GitHubのソース</a>
+              </div>
             </div>
           </article>
-          <article class="project">
-            <h3>Edge Agent Bridge</h3>
-            <div class="project__meta">Python / ブラウザ拡張機能、PyPIでv2.5.0を公開、MITライセンス</div>
-            <p>すでに開いているEdgeのタブを、スクリプトやAIエージェントからそのまま操作できるライブラリ。ログイン状態やVPNセッションを維持したまま自動化できる。ローカルWebSocketの往復は中央値9 ms、50アクションのバッチ実行は逐次実行の7.9倍高速。テレメトリなし、Python 3.10以外の依存なし。</p>
-            <div class="links">
-              <a href="https://github.com/shanewas/edge-agent-bridge" rel="noopener">GitHubのソース</a>
-              <a href="https://pypi.org/project/edge-agent-bridge/" rel="noopener">PyPIパッケージ</a>
+          <article class="pkg">
+            <img src="assets/img/pkg-mragent-oss.webp" alt="脳の形をしたメモリノードのネットワークに、エージェントがモジュールを接続するイラスト" width="2048" height="1152" loading="lazy">
+            <div class="pkg__body">
+              <h3>mragent-oss</h3>
+              <div class="pkg__meta">Python、PyPIでv0.1.0を公開</div>
+              <p>MRAgent は、AIエージェントにセッションをまたぐ永続的で構造化された記憶を与える、プラグイン可能なオープンソースのメモリ層です。</p>
+              <p class="pkg__install"><code>pip install mragent-oss</code></p>
+              <div class="links">
+                <a href="https://pypi.org/project/mragent-oss/" rel="noopener">PyPIパッケージ</a>
+              </div>
             </div>
           </article>
+          <article class="pkg">
+            <img src="assets/img/pkg-engram-sync.webp" alt="分岐する経路に沿ってメモリブロックをやり取りする2台のノートパソコンのイラスト" width="2048" height="1152" loading="lazy">
+            <div class="pkg__body">
+              <h3>engram-sync</h3>
+              <div class="pkg__meta">Python、PyPIでv3.2.1を公開</div>
+              <p>Engram Sync は、AIコーディングエージェントの記憶をマシン間で引き継げるようにするツールです。同期は自分専用の非公開gitリポジトリを通じて行われます。</p>
+              <p class="pkg__install"><code>pip install engram-sync</code></p>
+              <div class="links">
+                <a href="https://pypi.org/project/engram-sync/" rel="noopener">PyPIパッケージ</a>
+                <a href="https://github.com/shanewas/engram" rel="noopener">GitHubのソース</a>
+              </div>
+            </div>
+          </article>
+          <article class="pkg">
+            <img src="assets/img/pkg-posixipc.webp" alt="セマフォのランプとともに、1つの光るメモリブロックを共有する2つのプロセスのイラスト" width="2048" height="1152" loading="lazy">
+            <div class="pkg__body">
+              <h3>Shanewas.PosixIpc</h3>
+              <div class="pkg__meta">.NET、NuGetでv1.0.1を公開、MITライセンス</div>
+              <p>Shanewas.PosixIpc は、Linux上の.NETアプリケーションに System V 共有メモリとセマフォを提供するライブラリです。ネイティブバイナリを含まず、P/Invoke のみで動作します。</p>
+              <p class="pkg__install"><code>dotnet add package Shanewas.PosixIpc</code></p>
+              <div class="links">
+                <a href="https://www.nuget.org/packages/Shanewas.PosixIpc/" rel="noopener">NuGetパッケージ</a>
+                <a href="https://github.com/shanewas/posix-ipc-dotnet" rel="noopener">GitHubのソース</a>
+              </div>
+            </div>
+          </article>
+          <article class="pkg">
+            <img src="assets/img/pkg-form-validation.webp" alt="チェックマークの付いた行と、フラグの付いた1行を持つフォームのイラスト" width="2048" height="1152" loading="lazy">
+            <div class="pkg__body">
+              <h3>@shanewas/form-validation</h3>
+              <div class="pkg__meta">TypeScript、npmでv1.3.3を公開</div>
+              <p>@shanewas/form-validation は、Node でもブラウザでも同じように動作するルールベースの検証エンジンです。フィールド間のルールやカスタムバリデータにも対応します。</p>
+              <p class="pkg__install"><code>npm install @shanewas/form-validation</code></p>
+              <div class="links">
+                <a href="https://www.npmjs.com/package/@shanewas/form-validation" rel="noopener">npmパッケージ</a>
+                <a href="https://github.com/shanewas/ValidationEngine" rel="noopener">GitHubのソース</a>
+              </div>
+            </div>
+          </article>
+          <article class="pkg">
+            <img src="assets/img/pkg-doppelhand.webp" alt="半透明の手に導かれる大きなカーソルがあるデスクトップのイラスト" width="2048" height="1152" loading="lazy">
+            <div class="pkg__body">
+              <h3>doppelhand</h3>
+              <div class="pkg__meta">Python、PyPIでv1.5.0を公開、MITライセンス</div>
+              <p>Doppelhand は、常駐するローカルサーバーを通じて、AIエージェントに Windows のスクリーンショットとマウス・キーボード操作を提供していました。その後、agent-browser-bridge に統合されています。</p>
+              <p class="pkg__install"><code>pip install doppelhand</code></p>
+              <div class="links">
+                <a href="https://pypi.org/project/doppelhand/" rel="noopener">PyPIパッケージ</a>
+                <a href="https://github.com/shanewas/doppelhand" rel="noopener">GitHubのソース</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="featured featured--after">
           <article class="project">
             <h3>GhostScrape</h3>
             <div class="project__meta">FastAPI / PostgreSQL、運用中のSaaS</div>
-            <p>上記のステルスエンジンを基盤とするスクレイピングAPI。APIキー認証、利用量計測、クォータ課金、ローテーティングプロキシ層を備え、開発から運用まで一人で担当。</p>
+            <p>上記のステルスエンジンを基盤とするホスト型スクレイピングAPIです。APIキー、利用量の計測、クォータ課金、ローテーティングプロキシ層を備え、構築から運用までを担当しています。</p>
             <div class="links">
               <a href="https://ghostscrape.online/" rel="noopener">ghostscrape.online</a>
             </div>
@@ -171,28 +253,8 @@
         </div>
 
         <div class="more">
-          <h3>小さなライブラリとツール</h3>
+          <h3>その他のプロジェクト</h3>
           <ul>
-            <li>
-              <span class="more__name">Doppelhand</span>
-              <span class="more__what">AIエージェントにWindowsのスクリーンショットとマウス・キーボード操作を提供。常駐ローカルサーバーで1アクション6 ms。PyPIでv1.4.0を公開。</span>
-              <span class="links"><a href="https://github.com/shanewas/doppelhand" rel="noopener">GitHub</a><a href="https://pypi.org/project/doppelhand/" rel="noopener">PyPI</a></span>
-            </li>
-            <li>
-              <span class="more__name">Shanewas.PosixIpc</span>
-              <span class="more__what">Linux上の.NET向けSystem V共有メモリ・セマフォライブラリ。ネイティブバイナリなしでP/Invokeのみ。NuGetでv1.0.1を公開。</span>
-              <span class="links"><a href="https://github.com/shanewas/posix-ipc-dotnet" rel="noopener">GitHub</a><a href="https://www.nuget.org/packages/Shanewas.PosixIpc/" rel="noopener">NuGet</a></span>
-            </li>
-            <li>
-              <span class="more__name">Engram</span>
-              <span class="more__what">コーディングエージェントの記憶をマシン間で同期。非公開のgitリポジトリに確認可能なコミットとして保存。</span>
-              <span class="links"><a href="https://github.com/shanewas/engram" rel="noopener">GitHub</a></span>
-            </li>
-            <li>
-              <span class="more__name">@shanewas/form-validation</span>
-              <span class="more__what">Nodeとブラウザで同じように動く、ルールベースのフォーム検証エンジン。npmでv1.3.3を公開。</span>
-              <span class="links"><a href="https://github.com/shanewas/ValidationEngine" rel="noopener">GitHub</a><a href="https://www.npmjs.com/package/@shanewas/form-validation" rel="noopener">npm</a></span>
-            </li>
             <li>
               <span class="more__name">ATS Resume Analyzer</span>
               <span class="more__what">応募者追跡システム（ATS）と同じ観点で履歴書を評価し、改善案を提示。</span>
@@ -200,6 +262,7 @@
             </li>
           </ul>
         </div>
+
       </section>
 
       <section id="research" aria-labelledby="research-h">
