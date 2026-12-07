@@ -88,10 +88,10 @@
           <text x="30" y="45" font-size="27" text-anchor="middle">ワ</text>
           <text x="30" y="77" font-size="27" text-anchor="middle">ジ</text>
         </svg>
-        <p class="hero__role">私は Shanewas Ahmed Nabil です。日本の宮崎で働くソフトウェアエンジニアです。日中は文書と署名のシステムに携わり、夜は自分が欲しいと思う開発者向けツールを作っています。その中で最も大きなものが agent-browser-bridge で、コーディングエージェントが実際のブラウザセッションの中で作業できるようにするツールです。Microsoft の Roslyn コンパイラへの貢献も行っています。</p>
+        <p class="hero__role">私は Shanewas Ahmed Nabil です。日本の宮崎で働くシニアソフトウェアエンジニアです。スカイコムでは、オフィスのファイルを署名済みPDFに変えるソフトウェアを作っています。変換、電子署名、そして文書ごとの監査証跡（誰が・いつ・何をしたかの記録）です。自分の時間には開発者向けツールを作っています。その中で最も大きなものが agent-browser-bridge で、コーディングエージェントが実際のブラウザセッションの中で作業できるようにするツールです。Microsoft の <a href="https://github.com/dotnet/roslyn/pull/86311" rel="noopener">Roslyn コンパイラ</a>への貢献も行い、修正はマージされました。</p>
 
         <ul class="proof">
-          <li>設計した自動化基盤 <strong>AIW Core</strong> が、大手銀行5行の本番環境で稼働</li>
+          <li>設計した自動化基盤 <strong>AIW Core</strong> が、バングラデシュの銀行4行の本番環境で稼働</li>
           <li><strong>OSSパッケージ8件</strong>を PyPI / npm / NuGet で公開</li>
         </ul>
 
@@ -110,7 +110,7 @@
             <div>
               <h3>株式会社スカイコム</h3>
               <div class="timeline__role">ソフトウェアエンジニア（日本）</div>
-              <p>スカイコムのPDFエンジン SkyPDF のコア開発を担当。C++ / C# を用いたRHEL上での解析・レンダリング・署名検証の実装、署名・レンダリング・変換のためのWebAPI設計、RPMパッケージングとCI/CDパイプラインの構築を担当。APIのボトルネックを解消し、本番環境のスループットを2倍に改善。この業務に関連して、日本の特許の発明者の一人として名前が記載されています。</p>
+              <p>スカイコムの文書製品全般に携わっています。チケットの多くは、医薬品の検査帳票へのペン入力を記録する監査証跡システム SkyPAS AT と、Linux上でPDFのレンダリング・変換・署名を行う、私が設計したWebAPIです。クラウド契約サービス SkySign の機能開発も担当しています。その土台にあるのが、C++ / C# で書かれたRHEL上のPDFエンジン SkyPDF で、RPMパッケージングとCI/CDパイプラインを構築しました。この業務に関連して、日本の特許の発明者の一人として名前が記載されています。</p>
             </div>
           </li>
           <li>
@@ -118,7 +118,7 @@
             <div>
               <h3>Ferntech Solutions</h3>
               <div class="timeline__role">ソフトウェアアーキテクト / プロジェクトマネージャー（バングラデシュ）</div>
-              <p>大手銀行5行に導入されたハイパーオートメーション基盤 AIW Core を設計。共通エンジン上に、デスクトップ（Electron）版とWeb版のオートメーションスタジオを構築。5名のチームを率い、要件定義からリリースまでを担当。</p>
+              <p>バングラデシュの銀行4行に導入されたハイパーオートメーション基盤 AIW Core を設計。共通エンジン上に、デスクトップ（Electron）版とWeb版のオートメーションスタジオを構築。5名のチームを率い、要件定義からリリースまでを担当。</p>
             </div>
           </li>
           <li>
@@ -172,7 +172,7 @@
 
       <section id="projects" aria-labelledby="projects-h">
         <h2 id="projects-h">プロジェクト</h2>
-        <p class="lede">SkyPDFは非公開のため、以下はすべてご自身で確認できる成果物です。</p>
+        <p class="lede">仕事のソフトウェアは非公開です。以下はすべて私自身のもので、実際に試せます。</p>
 
         <h3 class="subhead" id="packages">公開パッケージ</h3>
         <p class="lede">PyPI、NuGet、npm で自分の名前で公開している8つのパッケージです。最初の1つに最も多くの時間を費やしています。</p>
@@ -182,7 +182,7 @@
           <div class="pkg__body">
             <h3>agent-browser-bridge</h3>
             <div class="pkg__meta">Python、PyPIでv4.5.0を公開、MITライセンス</div>
-            <p>Agent Browser Bridge は、AIエージェントがすでに開いているブラウザのタブを、要素への参照を使って MCP、CLI、Python から操作できるようにするツールです。ログイン状態やセッションはそのまま維持されます。</p>
+            <p>Agent Browser Bridge は、AIエージェントがすでに開いているブラウザのタブを操作できるようにするツールです。MCP、コマンドライン、Python から使え、ログイン状態やセッションはそのまま維持されます。</p>
             <p class="pkg__install"><code>pip install agent-browser-bridge</code></p>
             <div class="links">
               <a href="https://pypi.org/project/agent-browser-bridge/" rel="noopener">PyPIパッケージ</a>
@@ -199,7 +199,7 @@
             <div class="pkg__body">
               <h3>agentic-stealth-browser</h3>
               <div class="pkg__meta">Python / Playwright、PyPIでv3.0.0を公開、MITライセンス</div>
-              <p>Agentic Stealth Browser は、自律エージェント向けの本番利用可能なブラウザ自動化フレームワークです。人間の操作を模倣し、現代のボット対策システムにも耐えます。</p>
+              <p>Agentic Stealth Browser は、通常のボットをブロックするウェブサイトをAIエージェントが閲覧できるようにするツールです。人間のように動き、自動ブラウザを止めるチェックを通過します。</p>
               <p class="pkg__install"><code>pip install agentic-stealth-browser</code></p>
               <div class="links">
                 <a href="https://pypi.org/project/agentic-stealth-browser/" rel="noopener">PyPIパッケージ</a>
@@ -212,7 +212,7 @@
             <div class="pkg__body">
               <h3>mragent-oss</h3>
               <div class="pkg__meta">Python、PyPIでv0.1.0を公開</div>
-              <p>MRAgent は、AIエージェントにセッションをまたぐ永続的で構造化された記憶を与える、プラグイン可能なオープンソースのメモリ層です。</p>
+              <p>MRAgent は、AIエージェントにセッションをまたいで残る記憶を与えるツールです。記憶は検索と更新ができる形で保存されます。</p>
               <p class="pkg__install"><code>pip install mragent-oss</code></p>
               <div class="links">
                 <a href="https://pypi.org/project/mragent-oss/" rel="noopener">PyPIパッケージ</a>
@@ -250,7 +250,7 @@
             <div class="pkg__body">
               <h3>@shanewas/form-validation</h3>
               <div class="pkg__meta">TypeScript、npmでv1.3.3を公開</div>
-              <p>@shanewas/form-validation は、Node でもブラウザでも同じように動作するルールベースの検証エンジンです。フィールド間のルールやカスタムバリデータにも対応します。</p>
+              <p>@shanewas/form-validation は、定義したルールでフォーム入力をチェックするツールです。Node でもブラウザでも同じように動作し、複数フィールドにまたがるルールにも対応します。</p>
               <p class="pkg__install"><code>npm install @shanewas/form-validation</code></p>
               <div class="links">
                 <a href="https://www.npmjs.com/package/@shanewas/form-validation" rel="noopener">npmパッケージ</a>
@@ -277,7 +277,7 @@
           <article class="project">
             <h3>GhostScrape</h3>
             <div class="project__meta">FastAPI / PostgreSQL、運用中のSaaS</div>
-            <p>上記のステルスエンジンを基盤とするホスト型スクレイピングAPIです。APIキー、利用量の計測、クォータ課金、ローテーティングプロキシ層を備え、構築から運用までを担当しています。</p>
+            <p>GhostScrape は、上記のステルスブラウザを基盤とするスクレイピングサービスです。構築も運用も私が担当しています。</p>
             <div class="links">
               <a href="https://ghostscrape.online/" rel="noopener">ghostscrape.online</a>
             </div>

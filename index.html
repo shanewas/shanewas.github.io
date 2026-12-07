@@ -88,10 +88,10 @@
           <text x="30" y="45" font-size="27" text-anchor="middle">ワ</text>
           <text x="30" y="77" font-size="27" text-anchor="middle">ジ</text>
         </svg>
-        <p class="hero__role">I am Shanewas Ahmed Nabil, a software engineer in Miyazaki, Japan. I spend my days on document and signing systems, and my evenings building the developer tools I wish existed. The biggest of them is agent-browser-bridge, which lets coding agents work inside a real browser session. I have also contributed to Microsoft's Roslyn compiler.</p>
+        <p class="hero__role">I am Shanewas Ahmed Nabil, a senior software engineer in Miyazaki, Japan. At SkyCom I build the software that turns office files into signed PDFs: conversion, electronic signatures, and the audit trail for each document. In my own time I build developer tools. The biggest of them is agent-browser-bridge, which lets coding agents work inside a real browser session. I have also contributed to Microsoft's <a href="https://github.com/dotnet/roslyn/pull/86311" rel="noopener">Roslyn compiler</a>, and the fix was merged.</p>
 
         <ul class="proof">
-          <li><strong>AIW Core</strong>, an automation platform I architected, ran in production at five major banks</li>
+          <li><strong>AIW Core</strong>, an automation platform I architected, ran in production at four banks in Bangladesh</li>
           <li><strong>Eight open-source packages</strong> on PyPI, npm and NuGet</li>
         </ul>
 
@@ -110,7 +110,7 @@
             <div>
               <h3>SkyCom Corporation</h3>
               <div class="timeline__role">Software engineer, Japan</div>
-              <p>Core developer on SkyPDF, SkyCom’s PDF engine: parsing, rendering and signature validation in C++ and C# on RHEL. I designed its WebAPI for signing, rendering and conversion, built the RPM packaging and CI/CD pipeline, and removed an API bottleneck that doubled production throughput. I am named as an inventor on a Japanese patent that came out of this work.</p>
+              <p>I work across SkyCom's document products. Most of my tickets are on SkyPAS AT, the audit-trail system for pen input on pharmaceutical inspection forms, and on the WebAPI I designed for rendering, converting and signing PDFs on Linux. I also build features for SkySign, SkyCom's cloud contract service. Underneath sits SkyPDF, the PDF engine in C++ and C# on RHEL; I built its RPM packaging and CI/CD pipeline there. I am named as an inventor on a Japanese patent that came out of this work.</p>
             </div>
           </li>
           <li>
@@ -118,7 +118,7 @@
             <div>
               <h3>Ferntech Solutions</h3>
               <div class="timeline__role">Software architect and project manager, Bangladesh</div>
-              <p>Architected AIW Core, a hyper-automation platform deployed to five major banks, and the automation studio on top of it for desktop (Electron) and web, sharing one engine. Led a team of five from requirements to release.</p>
+              <p>Architected AIW Core, a hyper-automation platform deployed at four banks in Bangladesh, and the automation studio on top of it for desktop (Electron) and web, sharing one engine. Led a team of five from requirements to release.</p>
             </div>
           </li>
           <li>
@@ -172,7 +172,7 @@
 
       <section id="projects" aria-labelledby="projects-h">
         <h2 id="projects-h">Projects</h2>
-        <p class="lede">SkyPDF is proprietary, so everything below is work you can inspect yourself.</p>
+        <p class="lede">My day-job software is proprietary. Everything below is my own, and you can try all of it.</p>
 
         <h3 class="subhead" id="packages">Published packages</h3>
         <p class="lede">Eight packages published under my own name on PyPI, NuGet and npm. The first one is where most of my time goes.</p>
@@ -182,7 +182,7 @@
           <div class="pkg__body">
             <h3>agent-browser-bridge</h3>
             <div class="pkg__meta">Python, v4.5.0 on PyPI, MIT</div>
-            <p>Agent Browser Bridge lets AI agents drive the browser tabs you already have open, by element reference, over MCP, a CLI or Python, so your logins and sessions keep working.</p>
+            <p>Agent Browser Bridge lets AI agents drive the browser tabs you already have open. It works over MCP, a command line or Python, and your logins and sessions keep working.</p>
             <p class="pkg__install"><code>pip install agent-browser-bridge</code></p>
             <div class="links">
               <a href="https://pypi.org/project/agent-browser-bridge/" rel="noopener">PyPI package</a>
@@ -199,7 +199,7 @@
             <div class="pkg__body">
               <h3>agentic-stealth-browser</h3>
               <div class="pkg__meta">Python and Playwright, v3.0.0 on PyPI, MIT</div>
-              <p>Agentic Stealth Browser is a production-grade, human-mimicking browser automation framework for autonomous agents, and it survives modern anti-bot systems.</p>
+              <p>Agentic Stealth Browser lets AI agents browse websites that block ordinary bots. It moves like a person and passes the checks that stop automated browsers.</p>
               <p class="pkg__install"><code>pip install agentic-stealth-browser</code></p>
               <div class="links">
                 <a href="https://pypi.org/project/agentic-stealth-browser/" rel="noopener">PyPI package</a>
@@ -212,7 +212,7 @@
             <div class="pkg__body">
               <h3>mragent-oss</h3>
               <div class="pkg__meta">Python, v0.1.0 on PyPI</div>
-              <p>MRAgent is a pluggable open-source memory layer that gives AI agents persistent, structured memory across sessions.</p>
+              <p>MRAgent gives AI agents a memory that lasts between sessions, stored in a structure they can search and update.</p>
               <p class="pkg__install"><code>pip install mragent-oss</code></p>
               <div class="links">
                 <a href="https://pypi.org/project/mragent-oss/" rel="noopener">PyPI package</a>
@@ -224,7 +224,7 @@
             <div class="pkg__body">
               <h3>engram-sync</h3>
               <div class="pkg__meta">Python, v3.2.1 on PyPI</div>
-              <p>Engram Sync gives AI coding agents a memory that follows them across machines, synced through your own private git repo.</p>
+              <p>Engram Sync gives an AI coding agent one memory that follows it across machines, synced through your own private git repo.</p>
               <p class="pkg__install"><code>pip install engram-sync</code></p>
               <div class="links">
                 <a href="https://pypi.org/project/engram-sync/" rel="noopener">PyPI package</a>
@@ -250,7 +250,7 @@
             <div class="pkg__body">
               <h3>@shanewas/form-validation</h3>
               <div class="pkg__meta">TypeScript, v1.3.3 on npm</div>
-              <p>@shanewas/form-validation is a rule-driven validation engine that behaves the same in Node and in the browser, including cross-field rules and custom validators.</p>
+              <p>@shanewas/form-validation checks form input against rules you define, and behaves the same in Node and in the browser, including rules that span several fields.</p>
               <p class="pkg__install"><code>npm install @shanewas/form-validation</code></p>
               <div class="links">
                 <a href="https://www.npmjs.com/package/@shanewas/form-validation" rel="noopener">npm package</a>
@@ -277,7 +277,7 @@
           <article class="project">
             <h3>GhostScrape</h3>
             <div class="project__meta">FastAPI and PostgreSQL, live SaaS</div>
-            <p>A hosted scraping API built on the stealth engine above, with API keys, usage metering, quota billing and a rotating proxy layer. I build and operate it end to end.</p>
+            <p>GhostScrape is a scraping service built on the stealth browser above. I built it, and I run it.</p>
             <div class="links">
               <a href="https://ghostscrape.online/" rel="noopener">ghostscrape.online</a>
             </div>
